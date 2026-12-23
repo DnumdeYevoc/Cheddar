@@ -43,7 +43,7 @@ Cheddar is a budgeting app that tracks, organizes, and visualizes transactions w
   - Excessive scope for limited experience 
 - Limited Exports
   - X-code built remotely using [codemagic](codemagic.io) (I don't own a Mac)
-  - Sideloaded to bypass apple paywall (using [Iloader]([url](https://iloader.app/))
+  - Sideloaded to bypass apple paywall (using [Iloader]([url](https://iloader.app/)) )
   - Free apple certificate has to be resigned (redownloaded) every week
 
 
